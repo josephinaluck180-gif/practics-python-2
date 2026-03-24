@@ -1,0 +1,68 @@
+
+# registered = input("Are you registered for exam (yes/no): ")
+# tuition_fee = input("Are the tuition fees paid already? (yes/no): ")
+
+# if registered == "yes" and tuition_fee == "yes":
+#     print("You are cleared")
+
+# elif registered == "yes" and tuition_fee == "no":
+#     print("Not allowed into the exam")
+
+# elif registered == "no" and tuition_fee == "yes":
+#     print("Not allowed into the exam")
+
+# else:
+#     print("Not allowed to come to school")
+
+# number = float(input("enter a number of your choice:"))
+# if number > 0:
+#     print("the number is positive")
+# elif number < 0:
+#     print("the number is negative")
+# else:
+#     print("the number is neutral")
+
+
+# score = float(input("enter your score: "))
+# if score >= 80:
+#     print("A")
+# elif score >= 70:
+#     print("B")
+# elif score >=60:
+#     print("C")
+# elif score >= 50:
+#     print("D")
+# else:
+#     print("F")
+
+#gros-salary....................................................
+# salary = float(input("enter the salary: "))
+# experience = int(input("enter the experence"))
+
+# if experience>=10:
+#     salary = salary + 0.5*salary
+#     print(f"your new salary is {new_salary}rwf")
+# elif experience>=5:
+#     new_salary =salary+ 0.2*salary
+#     print(f"your new salary is {new_salary}rwf")
+# else:
+#     print(f"your new salary is {salary}rwf")    
+
+#days of the week..........................................
+# day = input("enter the Day: ")
+# match day:
+#     case "1":
+#         print("Monday")
+#     case "2":
+#         print("Tuesday")
+#     case "3":
+#         print("Wednesday")
+#     case "4":
+#         print("Thursday")
+#     case "5":
+#         print("Friday")
+#     case "6":
+#         print("Saturday")
+#     case "7":
+#         print("Sunday")
+
